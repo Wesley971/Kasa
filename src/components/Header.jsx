@@ -1,4 +1,4 @@
-import logoKasa from "../assets/images/Logo.png";
+import logoKasa from "../assets/images/LOGO.png";
 import { NavLink } from "react-router-dom";
 const Header = () => {
   return (

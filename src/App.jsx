@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { HashRouter, Routes, Route } from "react-router-dom";
 import Header from "./components/Header"; // Importation du composant Header qui sera utilisé pour afficher l'en-tête de l'application.
 import Accueil from "./pages/Home"; // Importation du composant Accueil depuis le fichier Home.js, qui sera utilisé comme page d'accueil.
 import APropos from "./pages/About"; // Importation du composant APropos depuis le fichier About.js, qui sera utilisé comme page À propos.
@@ -8,7 +8,7 @@ import Location from "./pages/Location"; // Importation du composant Location de
 
 const App = () => { // Définition du composant fonctionnel App.
   return (
-    <BrowserRouter> {/* Utilisation du BrowserRouter pour gérer les routes de l'application. */}
+    <HashRouter> {/* Utilisation du HashRouter (compatible GitHub Pages) pour gérer les routes de l'application. */}
       <div className="AppContainer"> {/* Division principale de l'application avec la classe "AppContainer". */}
         <Header /> {/* Affichage du composant Header pour afficher l'en-tête de l'application. */}
         <div className="Content"> {/* Division pour le contenu principal de l'application. */}
@@ -21,7 +21,7 @@ const App = () => { // Définition du composant fonctionnel App.
         </div>
         <Footer /> {/* Affichage du composant Footer pour afficher le pied de page de l'application. */}
       </div>
-    </BrowserRouter>
+    </HashRouter>
   );
 };
 
